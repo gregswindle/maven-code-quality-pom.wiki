@@ -20,15 +20,16 @@ $ spring help
 ## Create a Spring Boot REST application
 > ![Requires a Terminal/command-line interface][icon-console-gray] **Open a Terminal/CLI to begin.**
 
-  1. Create a a Maven `pom.xml` file:
+1. Create a a Maven `pom.xml` file:
 
   ```bash
   $ atom pom.xml
   ```
-  
+
   <details>
     <summary><img src="./icon-xml-40.png" height="40" width="40" > Toggle sample Maven <tt>pom.xml</tt> view.</summary>
     <pre><code class="xml">
+
     <?xml version="1.0" encoding="UTF-8"?>
     <project xmlns="http://maven.apache.org/POM/4.0.0"
                 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -44,22 +45,19 @@ $ spring help
             <artifactId>spring-boot-starter-parent</artifactId>
             <version>1.5.8.RELEASE</version>
         </parent>
-
         <!-- Spring dependencies -->
-
         <dependencies>
             <dependency>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-starter-web</artifactId>
             </dependency>
         </dependencies>
-
         <!--/Spring dependencies -->
     </project>
     </code></pre>
   </details>
 
-  1. Confirm installation:
+1. Confirm installation:
 
   ```bash
   $ mvn dependency:tree
