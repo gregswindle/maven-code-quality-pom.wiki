@@ -25,6 +25,7 @@ $ spring help
   ```bash
   $ atom pom.xml
   ```
+  
   <details>
     <summary><img src="./icon-xml-40.png" height="40" width="40" > Toggle sample Maven <tt>pom.xml</tt> view.</summary>
     <pre><code class="xml">
