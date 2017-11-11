@@ -20,46 +20,46 @@ $ spring help
 ## Create a Spring Boot REST application
 > ![Requires a Terminal/command-line interface][icon-console-gray] **Open a Terminal/CLI to begin.**
 
-1. Create a a Maven `pom.xml` file:
+  1. Create a a Maven `pom.xml` file:
 
-  ```bash
-  $ atom pom.xml
-  ```
+    ```bash
+    $ atom pom.xml
+    ```
 
-1. Copy and paste the following XML into the `pom.xml` document:
+  1. Copy and paste the following XML into the `pom.xml` document:
 
-  ```xml
-  <?xml version="1.0" encoding="UTF-8"?>
-  <project xmlns="http://maven.apache.org/POM/4.0.0"
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
-    <modelVersion>4.0.0</modelVersion>
+    ```xml
+    <?xml version="1.0" encoding="UTF-8"?>
+    <project xmlns="http://maven.apache.org/POM/4.0.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+      <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.example</groupId>
-    <artifactId>myproject</artifactId>
-    <version>0.0.1-SNAPSHOT</version>
+      <groupId>com.example</groupId>
+      <artifactId>myproject</artifactId>
+      <version>0.0.1-SNAPSHOT</version>
 
-    <parent>
-      <groupId>org.springframework.boot</groupId>
-      <artifactId>spring-boot-starter-parent</artifactId>
-      <version>1.5.8.RELEASE</version>
-    </parent>
-
-    <!-- Additional lines to be added here... -->
-    <dependencies>
-      <dependency>
+      <parent>
         <groupId>org.springframework.boot</groupId>
-        <artifactId>spring-boot-starter-web</artifactId>
-      </dependency>
-    </dependencies>
-  </project>
-  ```
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>1.5.8.RELEASE</version>
+      </parent>
 
-1. Confirm installation:
+      <!-- Additional lines to be added here... -->
+      <dependencies>
+        <dependency>
+          <groupId>org.springframework.boot</groupId>
+          <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+      </dependencies>
+    </project>
+    ```
 
-  ```bash
-  $ mvn dependency:tree
-  ```
+  1. Confirm installation:
+
+    ```bash
+    $ mvn dependency:tree
+    ```
 
 
 ## Run a Spring Boot application
