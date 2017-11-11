@@ -25,36 +25,35 @@ $ spring help
   ```bash
   $ atom pom.xml
   ```
-  <details>
-    <summary><img src="./icon-xml-40.png" height="40" width="40" > Toggle sample Maven <tt>pom.xml</tt> view.</summary>
-    <pre><code class="xml">
 
-    <?xml version="1.0" encoding="UTF-8"?>
-    <project xmlns="http://maven.apache.org/POM/4.0.0"
-                xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-                xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
-        <modelVersion>4.0.0</modelVersion>
+1. Copy and paste the following XML into the `pom.xml` document:
 
-        <groupId>com.example</groupId>
-        <artifactId>myproject</artifactId>
-        <version>0.0.1-SNAPSHOT</version>
+  ```xml
+  <?xml version="1.0" encoding="UTF-8"?>
+  <project xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
 
-        <parent>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-parent</artifactId>
-            <version>1.5.8.RELEASE</version>
-        </parent>
-        <!-- Spring dependencies -->
-        <dependencies>
-            <dependency>
-                <groupId>org.springframework.boot</groupId>
-                <artifactId>spring-boot-starter-web</artifactId>
-            </dependency>
-        </dependencies>
-        <!--/Spring dependencies -->
-    </project>
-    </code></pre>
-  </details>
+    <groupId>com.example</groupId>
+    <artifactId>myproject</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+
+    <parent>
+      <groupId>org.springframework.boot</groupId>
+      <artifactId>spring-boot-starter-parent</artifactId>
+      <version>1.5.8.RELEASE</version>
+    </parent>
+
+    <!-- Additional lines to be added here... -->
+    <dependencies>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-web</artifactId>
+      </dependency>
+    </dependencies>
+  </project>
+  ```
 
 1. Confirm installation:
 
